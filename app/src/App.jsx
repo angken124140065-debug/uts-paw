@@ -7,6 +7,7 @@ import Detail from './pages/Detail.jsx'
 import Tambah from './pages/Tambah.jsx'
 import Statistik from './pages/Statistik.jsx'
 import Tentang from './pages/Tentang.jsx'
+import RingkasanAI from './pages/RingkasanAI.jsx'
 import TidakDitemukan from './pages/TidakDitemukan.jsx'
 
 export default function App() {
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="/koleksi/:id" element={<Detail />} />
           <Route path="/tambah" element={<Tambah />} />
           <Route path="/statistik" element={<Statistik />} />
+          <Route path="/ringkasan-ai" element={<RingkasanAI />} />
           <Route path="/tentang" element={<Tentang />} />
           <Route path="*" element={<TidakDitemukan />} />
         </Route>
